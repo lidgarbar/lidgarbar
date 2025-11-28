@@ -1,17 +1,57 @@
 # Hello from Seville! 👋
 
 ## About Me
-- 🎓 I'm a Computer Science Engineering student at the University of Seville, deeply immersed in the realms of technology.
-- 🧠 My expertise spans Machine Learning, Artificial Intelligence, Data Analysis, and more.
-- 💻 My preferred languages are Java and Python.
+I am a Computer Science Engineer with a Master’s Degree in **Logic, Computation and Artificial Intelligence** from the University of Seville.  
+My work focuses on the design, implementation and evaluation of intelligent systems, with applications in **robotics**, **data engineering**, **machine learning**, and **algorithmic problem solving**.
 
-## Strengths
-- 💡 I excel in algorithm building and problem-solving, with a keen focus on Machine Learning.
-- 🚀 My repository features advanced Java and Python algorithms, including backtracking, heuristics, dynamic programming, genetic algorithms, and graph operations.
-- 🤖 I have hands-on experience with Convolutional Neural Networks (CNN) and Recurrent Neural Networks (RNN), showcasing my proficiency in Machine Learning.
+I develop modular, scalable solutions supported by strong theoretical foundations and practical experimentation. My preferred programming languages are **Python**, **Java**, and **C++**, depending on the project domain.
 
-## Curiosity Unleashed
-- 🌐 Eager to satiate my curiosity, I'm open to exploring diverse projects beyond my academic focus.
-- 🌱 Join me on this exciting journey of continuous learning and project exploration! 
+---
 
-[[![An image of @lidgarbar's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/lidgarbar)](https://holopin.io/@lidgarbar)]
+# Areas of Expertise
+
+## 1. Data Engineering
+I have experience in building and managing data pipelines for analytical and AI workflows, including:
+- Data preprocessing, transformation, and quality assurance.
+- ETL/ELT processes and data pipeline automation.
+- Structuring data for modeling, simulation, or analytics.
+- Applying engineering principles to ensure efficiency, modularity and reproducibility.
+
+---
+
+## 2. Robotics
+My specialization lies in **Artificial Intelligence applied to Robotics**, with a particular focus on multi-robot coordination and autonomous systems:
+- Multi-Robot Task Allocation with Uncertainty (**MRTA+U**).
+- Implementation of **IS-MCTS** (Information-Set Monte Carlo Tree Search) for decision-making under uncertainty.
+- Development of simulation environments and scenario generators.
+- Experience with **ROS** (Robot Operating System), navigation systems, behavior control and robot–environment interaction.
+- Evaluation of robotic algorithms through logs, metrics, and real-time simulation frameworks.
+
+---
+
+## 3. Machine Learning & Artificial Intelligence
+I work with both classical and modern AI techniques, including:
+- Development of Machine Learning models and evaluation pipelines.
+- Applied Deep Learning using **CNNs** and **RNNs**.
+- Classical AI approaches: search algorithms, planning, heuristics, constraint reasoning and probabilistic decision-making.
+- Decision-making under uncertainty, especially using Monte Carlo techniques.
+- Integration of ML and AI models into larger software systems or robotic decision pipelines.
+
+---
+
+## 4. Computation & Algorithmics
+I have a strong background in theoretical and applied computation, supported by algorithmic design skills:
+- Implementation of advanced algorithms: backtracking, heuristics, dynamic programming, genetic algorithms, and graph-based methods.
+- Design of computational strategies for optimization, resource allocation and complex problem solving.
+- Expertise in algorithmic complexity, formal methods, and rational agent models grounded in logic and computation.
+- Creation of modular, object-oriented architectures for simulation, optimization and multi-agent decision processes.
+
+---
+
+## Continuous Learning
+I am committed to ongoing professional development and exploration of interdisciplinary projects.  
+My goal is to build intelligent, robust and scalable systems that combine strong theoretical foundations with practical applicability.
+
+---
+
+[![Holopin Badges](https://holopin.me/lidgarbar)](https://holopin.io/@lidgarbar)
