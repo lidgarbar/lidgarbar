@@ -1,6 +1,9 @@
 # Hello from Seville! 👋
 
 ## About Me
+I am a **PhD student at Universidad Pablo de Olavide (UPO)** in Seville, where I work as a researcher at the **Service Robotics Lab (SRL)**.  
+My doctoral research focuses on **multi-robot coordination under uncertainty**, in particular Multi-Robot Task Allocation with Uncertainty (**MRTA+U**) using Information-Set Monte Carlo Tree Search (**IS-MCTS**).
+
 I am a Computer Science Engineer with a Master’s Degree in **Logic, Computation and Artificial Intelligence** from the University of Seville.  
 My work focuses on the design, implementation and evaluation of intelligent systems, with applications in **robotics**, **data engineering**, **machine learning**, and **algorithmic problem solving**.
 
@@ -20,7 +23,7 @@ I have experience in building and managing data pipelines for analytical and AI 
 ---
 
 ## 2. Robotics
-My specialization lies in **Artificial Intelligence applied to Robotics**, with a particular focus on multi-robot coordination and autonomous systems:
+As part of my PhD at the SRL, my specialization lies in **Artificial Intelligence applied to Robotics**, with a particular focus on multi-robot coordination and autonomous systems:
 - Multi-Robot Task Allocation with Uncertainty (**MRTA+U**).
 - Implementation of **IS-MCTS** (Information-Set Monte Carlo Tree Search) for decision-making under uncertainty.
 - Development of simulation environments and scenario generators.
